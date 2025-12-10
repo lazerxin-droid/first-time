@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6efe7;
+  margin: 0;
+}
+
+.box {
+  max-width: 900px;
+  margin: 40px auto;          /* bikin semua konten di tengah halaman */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0.1);
+  background: #feecc8;
+}
+
+h1, h2, .intro {
+  text-align: center;
+  margin: 0 0 10px;
+  color: #5a3e2b;/* judul dan intro di tengah */
+}
+
+/* layout waifu card */
+.waifu, .meme {
+  position: relative;
+  width: 345px;
+  margin: 20px auto;        /* card di tengah */
+}
+
+/* iframe full ke lebar card */
+.waifu iframe,
+.meme iframe {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* label di atas gambar, teks di tengah */
+.label {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-align: center;
+}
+
+
+h3, p{
+  text-align: center;
+}
